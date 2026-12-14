@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Mail",
+  "description": "A fast, extensible desktop email client with built-in themes, multi-account support, optional backend snooze/send-later, and a modular plugin system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
